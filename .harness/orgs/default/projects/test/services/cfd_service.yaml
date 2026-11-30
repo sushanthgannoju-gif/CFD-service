@@ -3,3 +3,22 @@ service:
   identifier: cfd_service
   orgIdentifier: default
   projectIdentifier: test
+  serviceDefinition:
+    spec:
+      manifests:
+        - manifest:
+            identifier: manifest
+            type: K8sManifest
+            spec:
+              store:
+                type: Github
+                spec:
+                  connectorRef: connector_Github_040f
+                  gitFetchType: Branch
+                  paths:
+                    - k8s/nginx
+                  repoName: sushanthgannoju-gif/Harness-test
+                  branch: main
+              skipResourceVersioning: false
+              enableDeclarativeRollback: false
+    type: Kubernetes
