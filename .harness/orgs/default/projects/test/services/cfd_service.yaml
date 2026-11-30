@@ -1,0 +1,5 @@
+service:
+  name: cfd_service
+  identifier: cfd_service
+  orgIdentifier: default
+  projectIdentifier: test
