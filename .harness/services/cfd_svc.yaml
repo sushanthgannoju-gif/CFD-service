@@ -1,0 +1,13 @@
+service:
+  name: cfd_svc
+  identifier: cfd_svc
+  orgIdentifier: default
+  projectIdentifier: test
+  serviceDefinition:
+    type: Kubernetes
+    spec:
+      variables:
+        - name: greeting
+          type: String
+          value: hello
+  gitOpsEnabled: false
