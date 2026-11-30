@@ -1,0 +1,6 @@
+overrides:
+  variables:
+    - name: greeting1
+      type: String
+      value: override
+      required: false
