@@ -1,0 +1,6 @@
+overrides:
+  variables:
+    - name: override
+      type: String
+      value: abcd
+      required: false
