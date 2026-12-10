@@ -1,0 +1,6 @@
+overrides:
+  variables:
+    - name: adas
+      type: String
+      value: asdas
+      required: false
